@@ -1,0 +1,21 @@
+---
+title: About
+description: "Education, teaching, and academic awards."
+---
+
+## Education
+
+I completed my M2 in mathematics with honours at CY Cergy Paris Université in June 2026. I earned a BSc (Hons) in Mathematics with First Class Honours from the University of Peradeniya, where I minored in statistics.
+
+## Teaching
+
+At the University of Peradeniya, I worked as a teaching assistant in the Department of Mathematics, covering general topology, algebraic topology, and financial analysis. I later worked in the Department of Engineering Mathematics, where I taught Fourier analysis, complex analysis, and calculus.
+
+## Awards and service
+
+I received the Alumni Prize for Excellence in Mathematics and a University Award for Academic Excellence at the University of Peradeniya. During my master’s, I received a scholarship from the Foundation for Scientific Modeling and a thesis research grant from CY Cergy Paris Université.
+
+I also served as junior treasurer of the Mathematical Society of the University of Peradeniya and contributed to mathematics outreach for secondary school students in Sri Lanka.
+
+[Download my CV (PDF)](https://drive.google.com/file/d/1dxs24TSD_rNrbM0zlRQfmAL1TTWnMQ-C/view?usp=sharing)
+

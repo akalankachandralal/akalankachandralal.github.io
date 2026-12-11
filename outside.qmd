@@ -1,0 +1,24 @@
+---
+title: Outside of Work
+description: "Boxing and personal interests."
+---
+
+I began boxing at age twelve and have competed in the light flyweight division.
+
+```{=html}
+<div class="outside-gallery outside-gallery--boxing" role="group" aria-label="Boxing photos">
+  <img src="images/outside-of-work/outside-of-work-2.webp" alt="Holding a medal and certificate beside a boxing ring" width="847" height="1280" loading="lazy" decoding="async">
+  <img src="images/outside-of-work/outside-of-work-3.webp" alt="Receiving an award in a boxing ring" width="854" height="1280" loading="lazy" decoding="async">
+  <img src="images/outside-of-work/outside-of-work-4.webp" alt="Two boxers competing in a boxing ring" width="1280" height="1120" loading="lazy" decoding="async">
+</div>
+```
+
+I’m a former bodybuilder.
+
+```{=html}
+<div class="outside-gallery outside-gallery--bodybuilding" role="group" aria-label="Bodybuilding photo">
+  <img src="images/outside-of-work/outside-of-work-1.webp" alt="Bodybuilding portrait" width="480" height="639" loading="lazy" decoding="async">
+</div>
+```
+
+I also enjoy walking and exploring questions in philosophy.

@@ -1,0 +1,10 @@
+---
+title: Contact
+description: "Send me a message about research, teaching, or other academic enquiries."
+---
+
+[Open the form in a separate tab](https://tally.so/r/WJARMQ){target="_blank" rel="noopener noreferrer"}
+
+```{=html}
+<iframe class="contact-form" src="https://tally.so/embed/WJARMQ?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1" title="Send a message to Akalanka Chandralal" loading="lazy" height="590" width="100%"></iframe>
+```

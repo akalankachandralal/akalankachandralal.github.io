@@ -1,0 +1,16 @@
+---
+title: "Akalanka Chandralal"
+subtitle: "Mathematics"
+description: "Research, notes, and contact information for Akalanka Chandralal."
+---
+
+::: {.home-lead}
+I completed an M2 in mathematics with honours at CY Cergy Paris Université in June 2026. My interests include geometric analysis, differential geometry, topology, and partial differential equations.
+
+[CV (PDF)](https://drive.google.com/file/d/1dxs24TSD_rNrbM0zlRQfmAL1TTWnMQ-C/view?usp=sharing){.primary-link} [Contact](contact.qmd){.quiet-link}
+:::
+
+## Academic profiles
+
+[LinkedIn](https://www.linkedin.com/in/akalanka-chandralal-715aa334b/) · [ResearchGate](https://www.researchgate.net/profile/Akalanka-Chandralal) · [Mathematics Stack Exchange](https://math.stackexchange.com/users/805838/akalanka)
+

@@ -1,0 +1,48 @@
+---
+title: Research Notes
+description: "An example note with LaTeX equations and a numbered proposition."
+---
+
+## A coarse equivalence on the integers
+
+::: {.note-label}
+Example note
+:::
+
+Give $\mathbb Z$ its usual metric $d(m,n)=|m-n|$ and let $O=2\mathbb Z+1$ be the odd integers with the subspace metric. Define
+
+::: {.display-equation}
+$$
+r(n)=
+\begin{cases}
+n,   & n\in O,\\
+n+1, & n\notin O.
+\end{cases}
+$$
+:::
+
+::: {#prp-odd-integers}
+## Bounded displacement
+
+The inclusion $i\colon O\hookrightarrow\mathbb Z$ is a coarse equivalence, with coarse inverse $r$.
+:::
+
+*Proof.* We have $r\circ i=\operatorname{id}_O$ and $d(i\circ r(n),n)\leq 1$ for each $n\in\mathbb Z$. The triangle inequality gives $d(r(m),r(n))\leq d(m,n)+2$, so $r$ is bornologous. It is also proper because the preimage of a bounded subset of $O$ lies in its closed $1$-neighbourhood in $\mathbb Z$. Thus the two maps are coarse inverses. $\square$
+
+<details>
+<summary>View the LaTeX source for the displayed equation</summary>
+
+```latex
+$$
+r(n)=
+\begin{cases}
+n,   & n\in O,\\
+n+1, & n\notin O.
+\end{cases}
+$$
+```
+
+</details>
+
+[Related research on coarse $Z$-sets](research.qmd#coarse-z-sets)
+

@@ -1,0 +1,52 @@
+---
+title: Research
+description: "Theses, projects, and conference abstracts."
+toc: true
+---
+
+## Publications {#publications .research-panel}
+
+### Conference abstracts {#conference-abstracts}
+
+#### Invariance of Coarse Z-Sets under Coarse Embeddings
+
+P. D. D. A. Chandralal and A. K. Amarasinghe · RESCON 2025
+
+[Proceedings abstract](https://ir.lib.pdn.ac.lk/handle/20.500.14444/6138)
+
+
+#### Z-Sets in Large Scale Geometry
+
+P. D. D. A. Chandralal and A. K. Amarasinghe · ICMME 2025
+
+[Proceedings abstract](https://ir.lib.pdn.ac.lk/handle/20.500.14444/6389)
+
+
+#### Homotopy Analysis Method for Nonlinear Singular Boundary Value Problems
+
+P. D. D. A. Chandralal and M. T. M. Dewasurendra · ICMME 2023
+
+[Proceedings abstract (PDF)](https://www.pgis.lk/icmme2023/Event/ICMME23_Proceedings.pdf#page=74)
+
+## Theses {#theses .research-panel}
+
+### Master’s thesis {#masters-thesis-hodge-theory}
+
+For my M2 thesis at CY Cergy Paris Université, I studied de Rham cohomology, the de Rham theorem, and Poincaré duality before exploring Hodge theory. Louis Ioos and Jules Martel supervised the thesis, which I completed in June 2026.
+
+### Undergraduate thesis · $Z$-sets in large-scale geometry {#coarse-z-sets}
+
+With A. K. Amarasinghe, I studied coarse analogues of $Z$-sets from infinite-dimensional topology. The project concerns subsets whose removal preserves the coarse geometry of the ambient space.
+
+- [Undergraduate thesis (PDF)](https://drive.google.com/file/d/1Z_qxk1q8UUX-KQMIR3PifPUtS_F-jm7S/view?usp=sharing)
+- [Example note on coarse equivalence](notes.qmd#a-coarse-equivalence-on-the-integers)
+
+## Other research projects {#other-research-projects .research-panel}
+
+### Duistermaat–Heckman theorem
+
+In a collaborative project, I studied the Duistermaat–Heckman theorem and its connections with Fourier analysis, functional analysis, and quantum mechanics.
+
+### Nonlinear singular boundary value problems
+
+With M. T. M. Dewasurendra, I used the optimal homotopy analysis method to obtain approximate series solutions for nonlinear singular boundary value problems in physical models.

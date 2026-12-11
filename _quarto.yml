@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - .nojekyll
+    - images/outside-of-work/
+
+website:
+  title: "Akalanka Chandralal"
+  search: true
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: notes.qmd
+        text: Research Notes
+      - href: about.qmd
+        text: About
+      - href: outside.qmd
+        text: Outside of Work
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: "Akalanka Chandralal"
+    right:
+      - href: contact.qmd
+        text: Contact
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    html-math-method: mathml
+    link-external-newwindow: false
+    anchor-sections: true
+
