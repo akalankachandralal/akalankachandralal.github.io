@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I completed my M2 in mathematics with honours at CY Cergy Paris Université in June 2026. I earned a BSc (Hons) in Mathematics with First Class Honours from the University of Peradeniya, where I minored in statistics."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "",
+    "text": "I completed my M2 in mathematics with honours at CY Cergy Paris Université in June 2026. I earned a BSc (Hons) in Mathematics with First Class Honours from the University of Peradeniya, where I minored in statistics."
+  },
+  {
+    "objectID": "about.html#teaching",
+    "href": "about.html#teaching",
+    "title": "About",
+    "section": "Teaching",
+    "text": "Teaching\nAt the University of Peradeniya, I worked as a teaching assistant in the Department of Mathematics, covering general topology, algebraic topology, and financial analysis. I later worked in the Department of Engineering Mathematics, where I taught Fourier analysis, complex analysis, and calculus."
+  },
+  {
+    "objectID": "about.html#awards-and-service",
+    "href": "about.html#awards-and-service",
+    "title": "About",
+    "section": "Awards and service",
+    "text": "Awards and service\nI received the Alumni Prize for Excellence in Mathematics and a University Award for Academic Excellence at the University of Peradeniya. During my master’s, I received a scholarship from the Foundation for Scientific Modeling and a thesis research grant from CY Cergy Paris Université.\nI also served as junior treasurer of the Mathematical Society of the University of Peradeniya and contributed to mathematics outreach for secondary school students in Sri Lanka.\nDownload my CV (PDF)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Akalanka Chandralal",
+    "section": "",
+    "text": "I completed an M2 in mathematics with honours at CY Cergy Paris Université in June 2026. My interests include geometric analysis, differential geometry, topology, and partial differential equations.\nCV (PDF) Contact"
+  },
+  {
+    "objectID": "index.html#academic-profiles",
+    "href": "index.html#academic-profiles",
+    "title": "Akalanka Chandralal",
+    "section": "Academic profiles",
+    "text": "Academic profiles\nLinkedIn · ResearchGate · Mathematics Stack Exchange"
+  },
+  {
+    "objectID": "outside.html",
+    "href": "outside.html",
+    "title": "Outside of Work",
+    "section": "",
+    "text": "I began boxing at age twelve and have competed in the light flyweight division.\n\n  \n  \n  \n\nI’m a former bodybuilder.\n\n  \n\nI also enjoy walking and exploring questions in philosophy."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "P. D. D. A. Chandralal and A. K. Amarasinghe · RESCON 2025\nProceedings abstract\n\n\n\nP. D. D. A. Chandralal and A. K. Amarasinghe · ICMME 2025\nProceedings abstract\n\n\n\nP. D. D. A. Chandralal and M. T. M. Dewasurendra · ICMME 2023\nProceedings abstract (PDF)"
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "",
+    "text": "P. D. D. A. Chandralal and A. K. Amarasinghe · RESCON 2025\nProceedings abstract\n\n\n\nP. D. D. A. Chandralal and A. K. Amarasinghe · ICMME 2025\nProceedings abstract\n\n\n\nP. D. D. A. Chandralal and M. T. M. Dewasurendra · ICMME 2023\nProceedings abstract (PDF)"
+  },
+  {
+    "objectID": "research.html#theses",
+    "href": "research.html#theses",
+    "title": "Research",
+    "section": "Theses",
+    "text": "Theses\n\nMaster’s thesis\nFor my M2 thesis at CY Cergy Paris Université, I studied de Rham cohomology, the de Rham theorem, and Poincaré duality before exploring Hodge theory. Louis Ioos and Jules Martel supervised the thesis, which I completed in June 2026.\n\n\nUndergraduate thesis · ZZ-sets in large-scale geometry\nWith A. K. Amarasinghe, I studied coarse analogues of ZZ-sets from infinite-dimensional topology. The project concerns subsets whose removal preserves the coarse geometry of the ambient space.\n\nUndergraduate thesis (PDF)\nExample note on coarse equivalence"
+  },
+  {
+    "objectID": "research.html#other-research-projects",
+    "href": "research.html#other-research-projects",
+    "title": "Research",
+    "section": "Other research projects",
+    "text": "Other research projects\n\nDuistermaat–Heckman theorem\nIn a collaborative project, I studied the Duistermaat–Heckman theorem and its connections with Fourier analysis, functional analysis, and quantum mechanics.\n\n\nNonlinear singular boundary value problems\nWith M. T. M. Dewasurendra, I used the optimal homotopy analysis method to obtain approximate series solutions for nonlinear singular boundary value problems in physical models."
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Research Notes",
+    "section": "",
+    "text": "Example note\n\nGive ℤ\\mathbb Z its usual metric d(m,n)=|m−n|d(m,n)=|m-n| and let O=2ℤ+1O=2\\mathbb Z+1 be the odd integers with the subspace metric. Define\n\nr(n)={n,n∈O,n+1,n∉O.\nr(n)=\n\\begin{cases}\nn,   & n\\in O,\\\\\nn+1, & n\\notin O.\n\\end{cases}\n\n\n\nProposition 1 (Bounded displacement) The inclusion i:O↪ℤi\\colon O\\hookrightarrow\\mathbb Z is a coarse equivalence, with coarse inverse rr.\n\nProof. We have r∘i=id⁡Or\\circ i=\\operatorname{id}_O and d(i∘r(n),n)≤1d(i\\circ r(n),n)\\leq 1 for each n∈ℤn\\in\\mathbb Z. The triangle inequality gives d(r(m),r(n))≤d(m,n)+2d(r(m),r(n))\\leq d(m,n)+2, so rr is bornologous. It is also proper because the preimage of a bounded subset of OO lies in its closed 11-neighbourhood in ℤ\\mathbb Z. Thus the two maps are coarse inverses. ▫\\square\n\n\nView the LaTeX source for the displayed equation\n\n$$\nr(n)=\n\\begin{cases}\nn,   & n\\in O,\\\\\nn+1, & n\\notin O.\n\\end{cases}\n$$\n\nRelated research on coarse ZZ-sets"
+  },
+  {
+    "objectID": "notes.html#a-coarse-equivalence-on-the-integers",
+    "href": "notes.html#a-coarse-equivalence-on-the-integers",
+    "title": "Research Notes",
+    "section": "",
+    "text": "Example note\n\nGive ℤ\\mathbb Z its usual metric d(m,n)=|m−n|d(m,n)=|m-n| and let O=2ℤ+1O=2\\mathbb Z+1 be the odd integers with the subspace metric. Define\n\nr(n)={n,n∈O,n+1,n∉O.\nr(n)=\n\\begin{cases}\nn,   & n\\in O,\\\\\nn+1, & n\\notin O.\n\\end{cases}\n\n\n\nProposition 1 (Bounded displacement) The inclusion i:O↪ℤi\\colon O\\hookrightarrow\\mathbb Z is a coarse equivalence, with coarse inverse rr.\n\nProof. We have r∘i=id⁡Or\\circ i=\\operatorname{id}_O and d(i∘r(n),n)≤1d(i\\circ r(n),n)\\leq 1 for each n∈ℤn\\in\\mathbb Z. The triangle inequality gives d(r(m),r(n))≤d(m,n)+2d(r(m),r(n))\\leq d(m,n)+2, so rr is bornologous. It is also proper because the preimage of a bounded subset of OO lies in its closed 11-neighbourhood in ℤ\\mathbb Z. Thus the two maps are coarse inverses. ▫\\square\n\n\nView the LaTeX source for the displayed equation\n\n$$\nr(n)=\n\\begin{cases}\nn,   & n\\in O,\\\\\nn+1, & n\\notin O.\n\\end{cases}\n$$\n\nRelated research on coarse ZZ-sets"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Open the form in a separate tab"
+  }
+]
