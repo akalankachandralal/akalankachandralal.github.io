@@ -4,6 +4,18 @@ subtitle: "Mathematics"
 description: "Research, notes, and contact information for Akalanka Chandralal."
 ---
 
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Akalanka Chandralal",
+  "alternateName": "Akalanka",
+  "url": "https://akalankachandralal.github.io/"
+}
+</script>
+```
+
 ::: {.home-lead}
 I completed an M2 in mathematics with honours at CY Cergy Paris Université in June 2026. My interests include geometric analysis, differential geometry, topology, and partial differential equations.
 
